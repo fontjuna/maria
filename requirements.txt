@@ -1,0 +1,13 @@
+# 키움 OpenAPI (Windows only)
+pywin32>=305
+
+# GUI
+PyQt5>=5.15.9
+
+# Database
+pymysql>=1.1.0
+sqlalchemy>=2.0.23
+
+# Utilities
+python-dotenv>=1.0.0
+pandas>=2.1.4
